@@ -2,50 +2,53 @@
   <img src="https://github.com/JaleedAhmad/JaleedAhmad/blob/main/Cat.gif?raw=true" alt="Banner GIF" />
 </p>
 
-<h1 align="center">Hey there 👋, I'm Jaleed Ahmad</h1>
-<h3 align="center">Electrical Engineer | Embedded AI & IoT Enthusiast | Deep Learning + Signal Processing</h3>
+<h1 align="center">Hey there 👋, I'm Junaid Ameer Khan</h1>
+<h3 align="center">Computer Science Student | Full Stack Developer | AI & Computer Vision Enthusiast</h3>
 
 ---
 
-### ⚡ About Me
+### 🚀 About Me
 
-🎓 Electrical Engineer from Pakistan 🇵🇰  
-🔬 Passionate about real-time systems, embedded intelligence, and low-power AI solutions.  
-🤖 Worked on:
-- **Sign Language Translator using Accelerometers & Deep Learning**
-- **Real-time Emotion-Based Music Player using CNN + OpenCV**
-- **IoT-based Weather Monitoring System using Flask**
+🎓 **BS Computer Science** student at **Namal University Mianwali** (2022 – 2026)  
+💻 Full Stack Developer with strong expertise in **MERN Stack**  
+🤖 Passionate about **Computer Vision, AI-powered systems, and scalable web applications**
 
-🌱 Exploring: Docker 🐳 | Large Language Models (LLMs) 🧠 | Vision-Language Models (VLMs) 👁️ | Retrieval-Augmented Generation (RAG) 🔍| Deployment at the Edge 🌐
+🔍 Experienced in building **end-to-end solutions** — from system design to deployment  
+🌍 Worked with **local & international clients** on real-world production systems
+
+---
+
+### 🧠 Core Expertise
+
+- Full Stack Web Development (MERN)
+- Computer Vision & AI (Face Recognition, Pose Estimation)
+- REST APIs & Scalable Architectures
+- E-Commerce & Admin Dashboards
+- Deployment & Performance Optimization
 
 ---
 
 ### 🧰 Technologies & Tools
 
 <p align="left">
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Assembly-6E4C13?style=for-the-badge&logo=gnuassembly&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white"/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white"/>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/HuggingFace-FFBF00?style=for-the-badge&logo=huggingface&logoColor=black"/>
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
-  <img src="https://img.shields.io/badge/LLM-7B68EE?style=for-the-badge&logo=openai&logoColor=white"/>
-  <img src="https://img.shields.io/badge/VLM-4682B4?style=for-the-badge&logo=openai&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Stable%20Diffusion-FF69B4?style=for-the-badge&logo=stabilityai&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white"/>
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Jetson%20Nano-76B900?style=for-the-badge&logo=nvidia&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black"/>
   <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
+  <img src="https://img.shields.io/badge/YOLO-FF6F00?style=for-the-badge&logo=opencv&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge&logo=google&logoColor=white"/>
+  <img src="https://img.shields.io/badge/FaceNet-673AB7?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/InsightFace-3F51B5?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/TailwindCSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
 </p>
 
@@ -53,40 +56,65 @@
 
 ### 🔬 Featured Projects
 
-🚀 **[Sign Language Translator](https://github.com/JaleedAhmad/Sign-Language-Translator)**  
-Real-time sign language interpretation using MPU6050 sensors and a CNN-LSTM pipeline on Jetson Nano.  
-![Static Badge](https://img.shields.io/badge/Type-Embedded%20AI-blue) ![Static Badge](https://img.shields.io/badge/Platform-Jetson%20Nano-green)
+🚀 **FitZone – AI-Based Gym Monitoring System (FYP)**  
+🗓 *10/2025 – Present*  
+- Face recognition for attendance using **FaceNet & InsightFace**
+- Exercise tracking using **MediaPipe Pose**
+- Real-time monitoring dashboard  
+![Badge](https://img.shields.io/badge/Tech-Computer%20Vision-blue)
 
-🎧 **[Emotion-Based Music Player](https://github.com/JaleedAhmad/Emotion-Music-Player)**  
-Detects facial expressions with OpenCV + CNN and plays music that matches your mood.  
-![Static Badge](https://img.shields.io/badge/Tech-OpenCV%20%7C%20CNN-orange)
+🌐 **AICON – Academia Industry Collaboration Network**  
+🗓 *12/2025 – Present*  
+- National-level platform connecting universities & industries in Pakistan  
+- Role-based dashboards & collaboration tools  
 
-☁️ **[IoT Weather Monitor](https://github.com/JaleedAhmad/IoT-Weather-Monitor)**  
-Flask-based dashboard showing live sensor data from Raspberry pi 4.  
-![Static Badge](https://img.shields.io/badge/Tech-IoT%20%7C%20Flask-blueviolet)
+🛍 **GBone Apparel – Full E-Commerce Platform**  
+🗓 *12/2025 – 01/2026*  
+- Complete fashion e-commerce system  
+- Admin panel, payment integration, dashboards  
+
+📺 **OTT Reseller Platform**  
+🗓 *01/2025 – 02/2025*  
+- Admin-controlled OTT service selling platform  
+- Secure payments & customer management  
+
+👶 **Child Finder Hub**  
+🗓 *05/2025 – 08/2025*  
+- MERN app with **Flask-based facial recognition**
+- Real-time reporting for missing children  
+
+🎓 **University Club Management System**  
+🗓 *02/2025 – 07/2025*  
+- React + Firebase  
+- Admin approval & user management  
 
 ---
 
-### 🌱 Currently Learning
+### 💼 Experience
 
-- Advanced deployment using **Docker** and **Kubernetes**  
-- Integrating **LLMs + VLMs** for multimodal AI  
-- Building **LangChain-powered AI assistants**  
-- Optimizing **Edge AI inference** on **Jetson Nano**
+**Web Application Intern — T4Tutorials**  
+🗓 *03/2024 – 09/2024*  
+- Developed MERN stack applications  
+- Built custom WordPress solutions  
+- Deployed & optimized apps on Hostinger  
 
 ---
 
-### 🏆 GitHub Trophies
+### 🏆 Certifications & Achievements
 
-[![trophy](https://github-profile-trophy.vercel.app/?username=JaleedAhmad&theme=tokyonight&column=6)](https://github.com/ryo-ma/github-profile-trophy)
+🏅 **2nd Position** — Web Development Competition (COMSATS Vehari) — 2025  
+🤖 **Advanced AI Training Program** (2 Months) — 2025  
+💻 **Web Development Bootcamp** — Angela Yu (Udemy) — 2025  
+🥇 **Namal Hackathon (Coding)** — 5th Position — 2023  
+📘 **Web Application Course** — Meta Institute — 2023  
+🛠 **Hunarmand Naujawan Program** — Govt. College of Technology — 2023  
 
 ---
 
 ### 📊 GitHub Stats
 
-[![Jaleed’s GitHub stats](https://github-readme-stats-one-bice.vercel.app/api?username=JaleedAhmad&theme=tokyonight&show_icons=true)](https://github.com/anuraghazra/github-readme-stats)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=JaleedAhmad&layout=compact&theme=tokyonight)
-![Profile views](https://komarev.com/ghpvc/?username=JaleedAhmad&label=Profile%20Views&color=blueviolet&style=flat)
+![GitHub Stats](https://github-readme-stats-one-bice.vercel.app/api?username=JaleedAhmad&theme=tokyonight&show_icons=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=JaleedAhmad&layout=compact&theme=tokyonight)
 
 ---
 
@@ -96,24 +124,14 @@ Flask-based dashboard showing live sensor data from Raspberry pi 4.
 
 ---
 
-### 📫 Connect with Me
+### 📫 Connect With Me
 
 <p align="center">
-  <a href="mailto:jaleedahmad12@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="40"/></a>
-  <a href="https://www.linkedin.com/in/jaleed-ahmad/"><img src="https://skillicons.dev/icons?i=linkedin" height="40"/></a>
+  <a href="mailto:junaidameerkhan555@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="40"/></a>
+  <a href="https://www.linkedin.com/in/junaid-ameer-khan/"><img src="https://skillicons.dev/icons?i=linkedin" height="40"/></a>
   <a href="https://github.com/JaleedAhmad"><img src="https://skillicons.dev/icons?i=github" height="40"/></a>
-  <a href="https://www.kaggle.com/jaleedahmad"><img src="https://skillicons.dev/icons?i=kaggle" height="40"/></a>
 </p>
 
 ---
 
-### ⚙️ Fun Facts
-
-- 🎯 I bridge hardware and software for real-world AI systems  
-- 🧠 I thrive on solving embedded problems with smart algorithms  
-- 🎧 Music + Coding = Flow state 🔁  
-
----
-
-<p align="center">✨ Built with ❤️ by Jaleed Ahmad — Electrical Engineer ✨</p>
-# github
+<p align="center">✨ Built with ❤️ by Junaid Ameer Khan — Computer Science Student ✨</p>
